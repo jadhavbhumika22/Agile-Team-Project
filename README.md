@@ -1,35 +1,29 @@
-# Agile-Team-Project
-Mini project for Agile practical.
 # Agile Team Project
 
-# 1. Project Name
-Agile Team Project
+## Project Overview
+This project is developed as part of an Agile Team Project. It follows Agile methodology to understand teamwork, project planning, task management, and software development.
 
-# 2. Introduction
-Agile Team Project is developed using Agile methodology. It focuses on teamwork, collaboration, communication, and completing project tasks in small steps.
-
-# 3. Objectives
+## Objectives
+- To understand Agile methodology.
 - To improve teamwork and collaboration.
-- To manage project tasks efficiently.
-- To complete work within the given time.
-- To improve communication among team members.
-- To deliver a quality project.
+- To divide project tasks among team members.
+- To complete project activities step by step.
+- To understand project development processes.
 
-# 4. Technologies Used
-- HTML
-- CSS
-- JavaScript
-- Python
-- MySQL
+## Methodology
+Agile Methodology
 
-# 5. Features
-- User-friendly interface.
-- Task management.
-- Team collaboration.
-- Project progress tracking.
-- Easy communication.
-# 6. Agile Methodology
-Agile is a software development methodology in which a project is divided into small parts called iterations or sprints. It helps teams improve their work through regular feedback.
+## Tools Used
+- GitHub
+- Visual Studio Code
+- Git
 
-## 7. Conclusion
-The Agile Team Project helps students understand teamwork, project management, communication, and software development using Agile methodology
+## Key Features
+- Team collaboration
+- Task management
+- Project planning
+- Progress tracking
+- Version control using GitHub
+
+## Conclusion
+This project helped us understand Agile methodology, teamwork, collaboration, and the importance of managing a project through different development stages.
